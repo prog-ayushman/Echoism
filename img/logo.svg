@@ -1,0 +1,14 @@
+<svg width="400" height="100" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="100" fill="#121212"/>
+  <g>
+    <!-- Custom tilted 'e' as a logo -->
+    <text x="42" y="76" fill="#fff" font-family="Michroma" font-size="64"
+          font-weight="bold" transform="rotate(-25 40,70)">
+      e
+    </text>
+    <!-- Rest of the text -->
+    <text x="75" y="70" fill="#fff" font-family="Michroma" font-size="64" font-weight="bold">
+      choism
+    </text>
+  </g>
+</svg>
